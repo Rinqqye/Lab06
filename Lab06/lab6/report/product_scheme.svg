@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="740" viewBox="0 0 1040 740">
+<title>Сайт фотостудии. От выбора услуги до уведомления</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#435670"/></marker></defs>
+<rect width="1040" height="740" rx="18" fill="#f5f7fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142941" text-anchor="middle">
+<circle cx="77" cy="38" r="10" fill="#8fbaf2"/>
+<text x="192" y="44" font-size="17" font-weight="700">Страницы студии</text>
+<circle cx="417" cy="38" r="10" fill="#70caae"/>
+<text x="532" y="44" font-size="17" font-weight="700">Механизмы Wix</text>
+<circle cx="757" cy="38" r="10" fill="#ffc16e"/>
+<text x="872" y="44" font-size="17" font-weight="700">Внешний сервис</text>
+<text x="180" y="92" font-size="17" font-weight="700">Посетитель</text>
+<path d="M180 101v30" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<rect x="44" y="134" width="272" height="80" rx="12" fill="#d8e9ff"/>
+<text x="180" y="169" font-size="18" font-weight="700">Услуги</text>
+<text x="180" y="195" font-size="15" font-weight="400">Карточки и цены</text>
+<rect x="384" y="134" width="272" height="80" rx="12" fill="#d8e9ff"/>
+<text x="520" y="169" font-size="18" font-weight="700">Портфолио</text>
+<text x="520" y="195" font-size="15" font-weight="400">Список серий</text>
+<rect x="724" y="134" width="272" height="80" rx="12" fill="#d8e9ff"/>
+<text x="860" y="169" font-size="18" font-weight="700">Страница серии</text>
+<text x="860" y="195" font-size="15" font-weight="400">Галерея и кнопка заявки</text>
+<path d="M316 174h65" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<path d="M656 174h65" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="155" font-size="13" font-weight="400">смотрит</text>
+<text x="690" y="155" font-size="13" font-weight="400">выбор</text>
+<rect x="44" y="290" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="180" y="325" font-size="18" font-weight="700">Dataset услуг</text>
+<text x="180" y="351" font-size="15" font-weight="400">Название и цена</text>
+<path d="M180 290v-73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<path d="M180 446v-73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<rect x="384" y="290" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="520" y="325" font-size="18" font-weight="700">Dataset портфолио</text>
+<text x="520" y="351" font-size="15" font-weight="400">Обложки и ссылки</text>
+<path d="M520 290v-73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<path d="M520 446v-73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<rect x="44" y="446" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="180" y="481" font-size="18" font-weight="700">CMS · Услуги</text>
+<text x="180" y="507" font-size="15" font-weight="400">Одна запись на услугу</text>
+<rect x="384" y="446" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="520" y="481" font-size="18" font-weight="700">CMS · Серии</text>
+<text x="520" y="507" font-size="15" font-weight="400">Одна запись на съёмку</text>
+<path d="M384 486h-65" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="470" font-size="13" font-weight="400">ссылка</text>
+<path d="M656 486h34V244h69v-27" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="605" y="264" font-size="15" font-weight="400">Фото серии</text>
+<rect x="724" y="290" width="272" height="80" rx="12" fill="#d8e9ff"/>
+<text x="860" y="325" font-size="18" font-weight="700">Заявка</text>
+<text x="860" y="351" font-size="15" font-weight="400">Форма на сайте</text>
+<path d="M860 214v73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="922" y="255" font-size="15" font-weight="400">переход</text>
+<rect x="724" y="446" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="860" y="481" font-size="18" font-weight="700">Wix Forms</text>
+<text x="860" y="507" font-size="15" font-weight="400">Таблица ответов</text>
+<path d="M860 370v73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="927" y="412" font-size="15" font-weight="400">отправка</text>
+<rect x="724" y="602" width="272" height="80" rx="12" fill="#cff0e5"/>
+<text x="860" y="637" font-size="18" font-weight="700">Wix Automations</text>
+<text x="860" y="663" font-size="15" font-weight="400">Действие Send an email</text>
+<path d="M860 526v73" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="925" y="566" font-size="15" font-weight="400">событие</text>
+<rect x="384" y="602" width="272" height="80" rx="12" fill="#ffe6c3"/>
+<text x="520" y="637" font-size="18" font-weight="700">Почта студии</text>
+<text x="520" y="663" font-size="15" font-weight="400">Уведомление менеджеру</text>
+<path d="M724 642h-65" fill="none" stroke="#435670" stroke-width="2" marker-end="url(#a)"/>
+<text x="180" y="637" font-size="16" font-weight="400">Дата съёмки согласуется</text>
+<text x="180" y="661" font-size="16" font-weight="400">после ответа менеджера.</text>
+</g></svg>
